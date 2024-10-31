@@ -1,5 +1,9 @@
 <h1> Team
 
-<h1> Requirement$Specification
+<h1> Requirement
 
-<h1> Design$Planning
+<h1> Specification
+
+<h1> Design
+
+<h1> Planning
