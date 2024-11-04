@@ -1,7 +1,7 @@
 # Team 19_Chase Craft Wiki
 Welcome to Team 19_Chase Craft Wiki :laughing:
 
-# Team
+# :computer: Team
 ## 팀 명 및 소개
 팀의 이름인 ‘Chase Craft’ 에는 팀이 개발하고자 하는 게임의 메인 컨셉인 꼬리잡기(Chasing Tails)와 게임 제작 과정(Craft)의 의미를 합쳐, 개발하는 게임의 특색을 잘 나타내면서도 게임 개발 프로젝트를 통해 이루고자 하는 목표에 도달하겠다는 각오를 담고 있다.
 
@@ -12,7 +12,7 @@ Welcome to Team 19_Chase Craft Wiki :laughing:
 <br/>우동균(2020-13698) : Cuda 를 이용한 최적화 프로그램을 개발한 적이 있고, Python, JAVA를 다룰 수 있음. 맵 개발을 담당할 예정. 
 <br/>이수성(2020-13624) : Langchai을 사용하여 LLM을 이용한 서비스 제공 프로젝트를 진행한 적이 있고, C, JAVA, Python 등의 언어를 다룰 수 있음. UI 및 페이지 디자인을 담당할 예정.
 
-# Requirement & Specification
+# :computer: Requirement & Specification
 ## 게임 소개
 ### 게임 배경
 이 게임은 현대 도시를 시간적, 공간적 배경으로 한다. 게임 속에서 플레이어들은 도둑이 되어 맵 곳곳에 흩어진 보물상자와 열쇠를 찾아 나선다. 각 플레이어는 보물상자와 열쇠를 하나씩 손에 넣지만, 그 열쇠는 자신이 가진 보물상자와 맞지 않아 보물상자를 열 수 없다. 
@@ -94,7 +94,7 @@ Welcome to Team 19_Chase Craft Wiki :laughing:
 <br/>-로비로 이동 버튼을 누르면 로비 화면으로 되돌아간다.
 <br/>-게임 종료 버튼을 누르면 게임 시작 화면으로 되돌아간다.
 
-# Design & Planning
+# :computer: Design & Planning
 ## 타겟 환경 및 기대 사양
 이번 프로젝트는 P2P(Peer-to-Peer) 구조의 게임으로, 일반 데스크탑 및 노트북 환경에서도 원활하게 구동될 수 있는 사양을 목표로 하고 있다. 이를 기반으로 게임이 구동될 최소 요구 사양과 권장 사양을 정의하며, 네트워크 환경, 운영체제 지원 등을 포함한 상세 사양을 다음과 같이 작성하였다.
 
